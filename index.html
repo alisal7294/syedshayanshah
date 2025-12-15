@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Official Website | Pink Edition</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff4f9a, #ff7eb3, #ffc1dc);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: rgba(255, 20, 147, 0.85);
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 0 0 25px 25px;
+        }
+
+        nav h1 {
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* DROPDOWN */
+        nav ul li ul {
+            position: absolute;
+            top: 40px;
+            left: 0;
+            background: #ff2f92;
+            padding: 12px;
+            border-radius: 18px;
+            display: none;
+            flex-direction: column;
+            min-width: 170px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        nav ul li:hover ul {
+            display: flex;
+        }
+
+        nav ul li ul li {
+            padding: 8px 5px;
+        }
+
+        nav ul li ul li a {
+            font-size: 14px;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 70px 10%;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.15);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        /* OWNERS */
+        .owners {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .owner-card {
+            background: rgba(255, 20, 147, 0.8);
+            padding: 28px;
+            border-radius: 25px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .owner-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.25);
+        }
+
+        .owner-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        .contact-info p {
+            margin-bottom: 12px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: rgba(255, 20, 147, 0.9);
+            padding: 22px;
+            text-align: center;
+            border-radius: 25px 25px 0 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Pink Web Project</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+
+        <li>
+            <a>About ▾</a>
+            <ul>
+                <li><a href="#about">Project Info</a></li>
+                <li><a href="#owners">Team Members</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a>Contact ▾</a>
+            <ul>
+                <li><a href="#contact">Contact Details</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>About This Website</h2>
+        <p>
+            This website is created as an academic and practical project using HTML and CSS.
+            The purpose of this project is to demonstrate website creation, repository
+            management, and deployment using GitHub Pages. The design follows a modern
+            pink-themed interface with rounded components and dropdown navigation.
+        </p>
+    </div>
+</section>
+
+<section id="owners">
+    <div class="card">
+        <h2>Website Owners</h2>
+
+        <div class="owners">
+            <div class="owner-card">
+                <h3>Capt Shayaan</h3>
+                <p>Project Lead</p>
+            </div>
+
+            <div class="owner-card">
+                <h3>Captain Hamza Khalid</h3>
+                <p>Co-Owner</p>
+            </div>
+
+            <div class="owner-card">
+                <h3>Hamza Arshad</h3>
+                <p>Co-Owner</p>
+            </div>
+
+            <div class="owner-card">
+                <h3>Muqeet Dial</h3>
+                <p>Co-Owner</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Information</h2>
+        <div class="contact-info">
+            <p>Email: example@email.com</p>
+            <p>GitHub: github.com/yourusername</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Pink Web Project | Hosted on GitHub Pages
+</footer>
+
+</body>
+</html>
